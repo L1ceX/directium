@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "dx11mod",
+  "version": "${version}",
+  "name": "Directium",
+  "description": "A native Direct3D 11 rendering engine for Minecraft with GPU-driven terrain, Visibility Buffer shading, Hi-Z occlusion culling, and a modern Video Settings interface.",
+  "authors": [
+    "Directium Team"
+  ],
+  "icon": "assets/dx11mod/icon.png",
+  "license": "LGPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.dx11mod.DX11Mod"
+    ],
+    "modmenu": [
+      "dev.dx11mod.ModMenuCompat"
+    ]
+  },
+  "mixins": [
+    "dx11mod.mixins.json"
+  ],
+  "accessWidener": "dx11mod.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "conflicts": {
+    "distanthorizons": "*"
+  }
+}

@@ -1,0 +1,49 @@
+plugins {
+    id 'fabric-loom' version '1.16.3'
+}
+
+version = project.mod_version
+group = 'dev.dx11mod'
+
+base {
+    archivesName = 'directium'
+}
+
+repositories {
+    maven { url = 'https://maven.terraformersmc.com/' }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modCompileOnly "com.terraformersmc:modmenu:17.0.1"
+
+    implementation include("org.lwjgl:lwjgl-shaderc:3.3.3")
+    implementation include("org.lwjgl:lwjgl-spvc:3.3.3")
+    runtimeOnly include("org.lwjgl:lwjgl-shaderc:3.3.3:natives-windows")
+    runtimeOnly include("org.lwjgl:lwjgl-spvc:3.3.3:natives-windows")
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+}
+
+jar {
+    from('COPYING', 'COPYING.LESSER')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+loom {
+    accessWidenerPath = file('src/main/resources/dx11mod.accesswidener')
+}

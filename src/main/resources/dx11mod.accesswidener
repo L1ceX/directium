@@ -1,0 +1,58 @@
+accessWidener v2 named
+accessible class net/minecraft/client/renderer/SectionOcclusionGraph$Node
+accessible class net/minecraft/client/renderer/SectionOcclusionGraph$GraphStorage
+accessible class net/minecraft/client/renderer/SectionOcclusionGraph$SectionToNodeMap
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$Node <init> (Lnet/minecraft/client/renderer/chunk/SectionRenderDispatcher$RenderSection;Lnet/minecraft/core/Direction;I)V
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$Node setDirections (BLnet/minecraft/core/Direction;)V
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$Node hasDirection (Lnet/minecraft/core/Direction;)Z
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$Node addSourceDirection (Lnet/minecraft/core/Direction;)V
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$Node hasSourceDirections ()Z
+accessible field net/minecraft/client/renderer/SectionOcclusionGraph$Node directions B
+accessible field net/minecraft/client/renderer/SectionOcclusionGraph$Node section Lnet/minecraft/client/renderer/chunk/SectionRenderDispatcher$RenderSection;
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$SectionToNodeMap put (Lnet/minecraft/client/renderer/chunk/SectionRenderDispatcher$RenderSection;Lnet/minecraft/client/renderer/SectionOcclusionGraph$Node;)V
+accessible method net/minecraft/client/renderer/SectionOcclusionGraph$SectionToNodeMap get (Lnet/minecraft/client/renderer/chunk/SectionRenderDispatcher$RenderSection;)Lnet/minecraft/client/renderer/SectionOcclusionGraph$Node;
+accessible method net/minecraft/client/renderer/ViewArea getRenderSection (J)Lnet/minecraft/client/renderer/chunk/SectionRenderDispatcher$RenderSection;
+accessible class net/minecraft/client/renderer/texture/SpriteContents$AnimatedTexture
+accessible class net/minecraft/client/renderer/block/ModelBlockRenderer$CommonRenderStorage
+accessible class net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientOcclusionRenderStorage
+accessible method net/minecraft/client/renderer/block/ModelBlockRenderer$CommonRenderStorage <init> ()V
+accessible class net/minecraft/client/renderer/chunk/SectionCopy
+accessible field net/minecraft/client/renderer/chunk/SectionCopy section Lnet/minecraft/world/level/chunk/PalettedContainer;
+accessible field net/minecraft/client/renderer/chunk/SectionCopy debug Z
+accessible class net/minecraft/world/level/chunk/PalettedContainer$Data
+accessible field net/minecraft/world/level/chunk/PalettedContainer data Lnet/minecraft/world/level/chunk/PalettedContainer$Data;
+accessible field net/minecraft/client/model/geom/ModelPart cubes Ljava/util/List;
+accessible field net/minecraft/client/model/geom/ModelPart children Ljava/util/Map;
+accessible field com/mojang/blaze3d/vertex/PoseStack$Pose trustedNormals Z
+accessible field net/minecraft/client/renderer/rendertype/RenderType state Lnet/minecraft/client/renderer/rendertype/RenderSetup;
+accessible field net/minecraft/client/renderer/rendertype/RenderSetup pipeline Lcom/mojang/blaze3d/pipeline/RenderPipeline;
+accessible field net/minecraft/client/renderer/rendertype/RenderSetup textureTransform Lnet/minecraft/client/renderer/rendertype/TextureTransform;
+accessible field net/minecraft/client/renderer/rendertype/RenderSetup outputTarget Lnet/minecraft/client/renderer/rendertype/OutputTarget;
+accessible field net/minecraft/client/renderer/rendertype/RenderSetup layeringTransform Lnet/minecraft/client/renderer/rendertype/LayeringTransform;
+accessible class net/minecraft/client/renderer/rendertype/RenderSetup$TextureAndSampler
+accessible field net/minecraft/client/renderer/MultiBufferSource$BufferSource fixedBuffers Ljava/util/SequencedMap;
+accessible class net/minecraft/client/renderer/state/QuadParticleRenderState$Storage
+accessible field net/minecraft/client/renderer/state/QuadParticleRenderState$Storage floatValues [F
+accessible field net/minecraft/client/renderer/state/QuadParticleRenderState$Storage intValues [I
+accessible field net/minecraft/client/renderer/state/QuadParticleRenderState$Storage currentParticleIndex I
+accessible method net/minecraft/client/renderer/state/QuadParticleRenderState$Storage <init> ()V
+accessible field net/minecraft/world/level/biome/BiomeManager biomeZoomSeed J
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientOcclusionRenderStorage faceShape [F
+accessible class net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo corners [Lnet/minecraft/core/Direction;
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo doNonCubicWeight Z
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo vert0Weights [Lnet/minecraft/client/renderer/block/ModelBlockRenderer$SizeInfo;
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo vert1Weights [Lnet/minecraft/client/renderer/block/ModelBlockRenderer$SizeInfo;
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo vert2Weights [Lnet/minecraft/client/renderer/block/ModelBlockRenderer$SizeInfo;
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo vert3Weights [Lnet/minecraft/client/renderer/block/ModelBlockRenderer$SizeInfo;
+accessible method net/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo fromFacing (Lnet/minecraft/core/Direction;)Lnet/minecraft/client/renderer/block/ModelBlockRenderer$AdjacencyInfo;
+accessible class net/minecraft/client/renderer/block/ModelBlockRenderer$SizeInfo
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$SizeInfo index I
+accessible class net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap vert0 I
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap vert1 I
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap vert2 I
+accessible field net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap vert3 I
+accessible method net/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap fromFacing (Lnet/minecraft/core/Direction;)Lnet/minecraft/client/renderer/block/ModelBlockRenderer$AmbientVertexRemap;
+accessible field net/minecraft/client/gui/screens/options/OptionsSubScreen lastScreen Lnet/minecraft/client/gui/screens/Screen;
+accessible class net/minecraft/client/gui/render/state/GuiRenderState$Node
