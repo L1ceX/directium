@@ -65,7 +65,6 @@ In short: most content, interface and utility mods work. Mods that replace the r
 
 ## Known issues
 
-- On an RX 580 the picture has been seen to freeze while the game keeps running. `Ctrl + Shift + Win + B` restarts the graphics driver and brings it back. We do not know the cause yet.
 - Some mods that call OpenGL directly crash on launch. They are marked in the compatibility list.
 - Very fast flight can show missing chunks for a moment.
 
